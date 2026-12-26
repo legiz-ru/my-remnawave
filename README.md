@@ -26,6 +26,7 @@ included apps:
 - FlClashX ⭐
 - Clash Meta
 - v2rayNG
+- Brig
 
 ***
 
