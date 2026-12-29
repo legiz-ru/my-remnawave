@@ -2717,6 +2717,96 @@
           ],
           "featured": false,
           "svgIconKey": "VRayNG"
+        },
+        {
+          "name": "Brig",
+          "blocks": [
+            {
+              "title": {
+                "en": "App Installation",
+                "fa": "نصب برنامه",
+                "fr": "Installation de l'application",
+                "ru": "Установка приложения",
+                "zh": "应用安装"
+              },
+              "buttons": [
+                {
+                  "link": "https://play.google.com/store/apps/details?id=io.brig.client&referrer=utm_source%3Dremnawave%26utm_medium%3Dsubpage%26utm_campaign%3Dbrig_android",
+                  "text": {
+                    "en": "Open in Google Play",
+                    "fa": "باز کردن در Google Play",
+                    "fr": "Ouvrir dans Google Play",
+                    "ru": "Открыть в Google Play",
+                    "zh": "在 Google Play 打开"
+                  },
+                  "type": "external",
+                  "svgIconKey": "ExternalLink"
+                }
+              ],
+              "svgIconKey": "DownloadIcon",
+              "description": {
+                "en": "Install Brig from Google Play, then return to this page",
+                "ru": "Установите Brig из Google Play и вернитесь на эту страницу",
+                "zh": "从 Google Play 安装 Brig，然后返回此页面",
+                "fr": "Installez Brig depuis Google Play, puis revenez sur cette page",
+                "fa": "برنامه Brig را از Google Play نصب کنید و به این صفحه برگردید"
+              },
+              "svgIconColor": "cyan"
+            },
+            {
+              "title": {
+                "en": "Add Subscription",
+                "fa": "اضافه کردن اشتراک",
+                "fr": "Ajout de l'abonnement",
+                "ru": "Добавление подписки",
+                "zh": "添加订阅"
+              },
+              "buttons": [
+                {
+                  "link": "brig://import/{{SUBSCRIPTION_LINK}}",
+                  "text": {
+                    "en": "Add Subscription",
+                    "fa": "اضافه کردن اشتراک",
+                    "fr": "Ajouter l'abonnement",
+                    "ru": "Добавить подписку",
+                    "zh": "添加订阅"
+                  },
+                  "type": "subscriptionLink",
+                  "svgIconKey": "Plus"
+                }
+              ],
+              "svgIconKey": "CloudDownload",
+              "description": {
+                "en": "Use the button below. Check the provider’s domain in Brig and confirm the import. If the app does not open, copy the subscription link and paste it in Brig",
+                "ru": "Нажмите кнопку ниже. В Brig проверьте домен провайдера и подтвердите загрузку. Если приложение не открылось, скопируйте ссылку на подписку и вставьте её в Brig",
+                "zh": "点击下方按钮，在 Brig 中核对服务商域名并确认导入。如果应用未打开，请复制订阅链接并粘贴到 Brig 中",
+                "fr": "Appuyez sur le bouton ci-dessous. Vérifiez le domaine du fournisseur dans Brig et confirmez l’importation. Si l’application ne s’ouvre pas, copiez le lien d’abonnement et collez-le dans Brig",
+                "fa": "روی دکمه زیر بزنید. در Brig دامنه سرویس‌دهنده را بررسی و وارد کردن اشتراک را تأیید کنید. اگر برنامه باز نشد، پیوند اشتراک را کپی و در Brig جای‌گذاری کنید"
+              },
+              "svgIconColor": "cyan"
+            },
+            {
+              "title": {
+                "en": "Connect and use",
+                "fa": "متصل شوید و استفاده کنید",
+                "fr": "Connexion et utilisation",
+                "ru": "Подключение и использование",
+                "zh": "连接并使用"
+              },
+              "buttons": [],
+              "svgIconKey": "Check",
+              "description": {
+                "en": "Choose a server in Brig, connect and approve the VPN request from Android",
+                "ru": "Выберите сервер в Brig, нажмите «Подключить VPN» и разрешите Android создать VPN-соединение",
+                "zh": "在 Brig 中选择服务器并连接，然后允许 Android 建立 VPN 连接",
+                "fr": "Choisissez un serveur dans Brig, connectez-vous et acceptez la demande de connexion VPN sur Android",
+                "fa": "در Brig یک سرور انتخاب کنید، وصل شوید و درخواست اتصال VPN را در Android تأیید کنید"
+              },
+              "svgIconColor": "teal"
+            }
+          ],
+          "featured": false,
+          "svgIconKey": "Brig"
         }
       ],
       "svgIconKey": "Android",
@@ -4277,6 +4367,7 @@
     }
   },
   "svgLibrary": {
+    "Brig": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"80\" height=\"80\" viewBox=\"0 0 80 80\"><rect width=\"80\" height=\"80\" rx=\"16\" fill=\"#0A1425\"/><path d=\"M43,4 C39,22 38,39 40,54 C31,51 18,51 6,56 C22,42 34,22 43,4 Z\" fill=\"#F5B841\"/><path d=\"M6,56 Q25,46 38.8,42.4 Q39.1,49 40,54 C31,51 18,51 6,56 Z\" fill=\"#D18218\"/><path d=\"M47,14 C55,30 62,38 73,48 C62,47 52,50 45,54 Q42,37 47,14 Z\" fill=\"#F3FAFF\"/><path d=\"M5,61 C26,52 34,68 53,57 Q66,50 77,54 Q67,55 59,62 C41,79 23,60 5,61 Z\" fill=\"#F5B841\"/><path d=\"M18,66 C29,66 38,75 50,71 C40,81 28,71 18,66 Z\" fill=\"#F3FAFF\"/></svg>",
     "TV": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n      0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n      stroke-linejoin=\"round\"><path\n      stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M3 7m0 2a2 2 0 0 1 2 -2h14a2\n      2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2z\" /><path d=\"M16 3l-4 4l-4\n      -4\" /></svg>",
     "Gear": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0\n          0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"\n          stroke-linejoin=\"round\"><path\n          stroke=\"none\" d=\"M0 0h24v24H0z\" fill=\"none\"/><path d=\"M10.325 4.317c.426\n          -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31\n          .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.756 .426 1.756 2.924 0 3.35a1.724\n          1.724 0 0 0 -1.066 2.573c.94 1.543 -.826 3.31 -2.37 2.37a1.724 1.724 0 0\n          0 -2.572 1.065c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573\n          -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756\n          -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826\n          -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065z\" /><path d=\"M9 12a3 3 0\n          1 0 6 0a3 3 0 0 0 -6 0\" /></svg>",
     "Happ": "<svg width=\"50\" height=\"50\" viewBox=\"0 0 50 50\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M22.3264 3H12.3611L9.44444 20.1525L21.3542 8.22034L22.3264 3Z\" fill=\"#FAFAFA\"/>\n<path d=\"M10.9028 20.1525L22.8125 8.22034L20.8681 21.1469H28.4028L27.9167 21.6441L20.8681 28.8531H19.4097V30.5932L7.5 42.5254L10.9028 20.1525Z\" fill=\"#FAFAFA\"/>\n<path d=\"M41.0417 8.22034L28.8889 20.1525L31.684 3H41.7708L41.0417 8.22034Z\" fill=\"#FAFAFA\"/>\n<path d=\"M30.3472 20.1525L42.5 8.22034L38.6111 30.3446L26.9444 42.5254L29.0104 28.8531H22.3264L29.6181 21.1469H30.3472V20.1525Z\" fill=\"#FAFAFA\"/>\n<path d=\"M40.0694 30.3446L28.4028 42.5254L27.9167 47H37.8819L40.0694 30.3446Z\" fill=\"#FAFAFA\"/>\n<path d=\"M18.6806 47H8.47222L8.95833 42.5254L20.8681 30.5932L18.6806 47Z\" fill=\"#FAFAFA\"/>\n</svg>\n",
