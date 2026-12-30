@@ -17,6 +17,7 @@ included apps:
 - Shadowrocket
 - Streisand
 - sing-box
+- Ghostlane
 
 ***
 
@@ -26,6 +27,7 @@ included apps:
 - FlClashX ⭐
 - Clash Meta
 - v2rayNG
+- Ghostlane
 
 ***
 
@@ -36,6 +38,7 @@ included apps:
 - Prizrak-Box
 - Happ
 - Clash Verge
+- Ghostlane
 
 ***
 
@@ -47,6 +50,7 @@ included apps:
 - Prizrak-Box
 - RabbitHole
 - Clash Verge
+- Ghostlane
 
 ***
 
@@ -57,6 +61,7 @@ included apps:
 - Prizrak-Box ⭐
 - Happ
 - Clash Verge
+- Ghostlane
 
 ***
 
@@ -91,6 +96,7 @@ included apps:
 - Clash Mi ⭐
 - v2RayTun
 - Shadowrocket
+- Ghostlane
 
 ***
 
@@ -99,6 +105,7 @@ included apps:
 - Happ ⭐
 - FlClashX ⭐
 - v2RayTun
+- Ghostlane
 
 ***
 
@@ -109,6 +116,7 @@ included apps:
 - Prizrak-Box
 - Happ
 - Throne
+- Ghostlane
 
 ***
 
@@ -119,6 +127,7 @@ included apps:
 - Koala Clash
 - Prizrak-Box
 - RabbitHole
+- Ghostlane
 
 ***
 
@@ -129,6 +138,7 @@ included apps:
 - Prizrak-Box ⭐
 - Happ
 - Throne
+- Ghostlane
 
 ***
 
